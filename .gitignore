@@ -1,0 +1,31 @@
+# Kredensial dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Dependensi dan hasil build
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# Log dan file sementara
+*.log
+*.tmp
+~$*
